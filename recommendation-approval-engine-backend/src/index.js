@@ -12,9 +12,8 @@ import { config } from "./config.js";
  */
 async function main() {
   const cartId = process.argv[2] || config.conga.launchCartId;
-  const token = process.argv[3] || "";
   if (!cartId) {
-    throw new Error("Usage: node src/index.js <cartId> [token]");
+    throw new Error("Cart ID not provided. Pass as argument or set CONGA_LAUNCH_CART_ID in .env");
   }
 
   // --- Step 1: Build knowledge base from CSV ---
@@ -24,7 +23,7 @@ async function main() {
 
   // --- Step 2: Get current cart items ---
   console.log(`Fetching cart items for cart: ${cartId}...`);
-  const cartItems = await getCartItems(cartId, token);
+  const cartItems = await getCartItems(cartId);
   const items = Array.isArray(cartItems) ? cartItems : cartItems?.Items || cartItems?.data || [];
   console.log(`Cart has ${items.length} item(s)\n`);
 

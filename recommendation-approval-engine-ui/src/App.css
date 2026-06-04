@@ -1,0 +1,268 @@
+/* Conga Light Theme Styles */
+
+.conga-panel {
+  background: #ffffff;
+  border: 1px solid #dddbda;
+  border-radius: 4px;
+}
+
+.conga-panel-hover:hover {
+  background: #fdfdfd;
+  border-color: #0070d2;
+  box-shadow: 0 2px 8px rgba(0, 112, 210, 0.08);
+}
+
+/* Add to Cart button styles based on Conga theme */
+.conga-btn-outline {
+  background-color: #ffffff;
+  border: 1px solid #0070d2;
+  color: #0070d2;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.15s ease-in-out;
+}
+
+.conga-btn-outline:hover {
+  background-color: #f4f6f9;
+  color: #005fb2;
+  border-color: #005fb2;
+}
+
+.conga-btn-outline:disabled {
+  background-color: #f4f6f9;
+  border-color: #d8dde6;
+  color: #b0adab;
+  cursor: not-allowed;
+}
+
+.conga-btn-success {
+  background-color: #e8f5e9;
+  border: 1px solid #2e7d32;
+  color: #2e7d32;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Shimmer loading animation styling for light mode */
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    #f4f6f9 25%,
+    #e2e8f0 50%,
+    #f4f6f9 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid #0070d2;
+  outline-offset: 2px;
+}
+
+/* Chatbot Chart Widget Page Split Layout CSS */
+.split-container {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  overflow: hidden;
+  background-color: #f3f2f1;
+}
+
+.chat-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-right: 1px solid #dddbda;
+  min-width: 380px;
+  max-width: 500px;
+  height: 100%;
+}
+
+.chart-panel {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  overflow-y: auto;
+  gap: 1.25rem;
+  height: 100%;
+  background-color: #f8f9fa;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chat-bubble {
+  max-width: 85%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.chat-bubble.user {
+  background-color: #0070d2;
+  color: #ffffff;
+  align-self: flex-end;
+  border-bottom-right-radius: 2px;
+}
+
+.chat-bubble.agent {
+  background-color: #f3f2f1;
+  color: #1b1b1b;
+  align-self: flex-start;
+  border-bottom-left-radius: 2px;
+  border: 1px solid #dddbda;
+}
+
+.chat-bubble.system {
+  background-color: #fff9db;
+  color: #856404;
+  border: 1px solid #ffeeba;
+  align-self: center;
+  text-align: center;
+  max-width: 95%;
+}
+
+.chat-input-area {
+  padding: 1rem;
+  border-top: 1px solid #dddbda;
+  background-color: #ffffff;
+}
+
+.chat-textarea-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.chat-textarea-container textarea {
+  flex: 1;
+  height: 48px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #dddbda;
+  border-radius: 4px;
+  resize: none;
+  font-family: inherit;
+  font-size: 0.875rem;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.chat-textarea-container textarea:focus {
+  border-color: #0070d2;
+  outline: none;
+}
+
+.chat-send-btn {
+  background-color: #0070d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 0 1.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-send-btn:hover:not(:disabled) {
+  background-color: #005fb2;
+}
+
+.chat-send-btn:disabled {
+  background-color: #c9c7c5;
+  cursor: not-allowed;
+}
+
+.suggestion-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.suggestion-chip {
+  background: #f4f6f9;
+  border: 1px solid #dddbda;
+  color: #0070d2;
+  padding: 0.35rem 0.6rem;
+  border-radius: 100px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.15s;
+  font-weight: 500;
+}
+
+.suggestion-chip:hover {
+  background: #0070d2;
+  color: #ffffff;
+  border-color: #0070d2;
+}
+
+.chart-card {
+  background: #ffffff;
+  border: 1px solid #dddbda;
+  border-radius: 6px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.chart-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1b2733;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.chart-container-wrapper {
+  position: relative;
+  height: 320px;
+  width: 100%;
+}
+
+.insights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.insights-list li {
+  font-size: 0.825rem;
+  line-height: 1.45;
+  color: #4a5568;
+}
+
+.response-message {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #2d3748;
+}
+

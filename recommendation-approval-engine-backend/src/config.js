@@ -6,6 +6,15 @@ export const config = {
       process.env.CONGA_API_BASE ||
       "https://rls-dev.congacloud.io/api/data/v1/objects",
     authToken: process.env.CONGA_AUTH_TOKEN || "",
+    authUrl:
+      process.env.CONGA_AUTH_URL ||
+      "https://login-rlsdev.congacloud.io/api/v1/auth/connect/token",
+    clientId: process.env.CONGA_CLIENT_ID || "",
+    clientSecret: process.env.CONGA_CLIENT_SECRET || "",
+    oauthUserId: process.env.CONGA_OAUTH_USER_ID || "",
+    orgId: process.env.CONGA_ORG_ID || "",
+    orgFid: process.env.CONGA_ORG_FID || "",
+    userIdHeader: process.env.CONGA_USER_ID_HEADER || "",
     extraHeaders: process.env.CONGA_HEADERS_JSON
       ? JSON.parse(process.env.CONGA_HEADERS_JSON)
       : {},
